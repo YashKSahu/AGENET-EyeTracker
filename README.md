@@ -23,7 +23,7 @@ cd AGENET-EyeTracker
 
 **2. Download the application files**
 
-Download **`AGENet-app.zip`** from this Google Drive folder: <https://drive.google.com/drive/folders/1SbH47wvnuzf-oh-DgjzmEpMmZKfmlP2V?usp=drive_link>
+Download **`AGENet-app.zip`** from this Google Drive folder: <https://drive.google.com/file/d/1aG51nZdyi5F5U70eG1G9PmH-mHRMTp5J/>
 
 **3. Extract it into the repository folder**
 
