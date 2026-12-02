@@ -1,0 +1,9 @@
+# Prebuilt application (downloaded from Google Drive, see README)
+app/
+
+# Participant data (private)
+app/participants/
+
+__pycache__/
+.venv/
+.env

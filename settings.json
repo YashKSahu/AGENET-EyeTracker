@@ -1,0 +1,37 @@
+{
+  // ===== 1. CHANGE THESE FOR YOUR COMPUTER =====
+  // Visible screen size in millimetres (measure the lit area with a ruler).
+  "WidthScreenMm": 355.0,
+  "HeightScreenMm": 200.0,
+  // Webcam number: 0 = first / built-in camera, 1 = second camera, ...
+  "CameraNumber": 0,
+  "CameraResolutionWidth": 1280,
+  "CameraResolutionHeight": 720,
+
+  // ===== 2. CALIBRATION =====
+  // Start-form tick box "Run calibration": false = starts ticked, true = starts unticked (reuse saved calibration).
+  // (The very first run always calibrates, there is nothing to reuse yet.)
+  "UseExistingModel": false,
+  "CalibPointDurationMs": 5000,   // how long each dot stays on screen
+  "CalibCollectMarginMs": 1000,   // ignore the first/last N ms of each dot while the eye settles
+  "CalibGapMs": 500,              // pause between dots
+  "PolyDegree": 1,                // 1 = linear (robust), 2 = quadratic
+
+  // ===== 3. MOUSE =====
+  // "GazeMouse" = cursor follows your eyes and a dwell click is sent
+  // "GazeOnly"  = cursor follows your eyes only while SPACE is held
+  // "Off"       = only the red dot is shown, your real mouse is never touched
+  "MouseMode": "Off",
+  "DwellTimeMs": 1200,            // look at one spot this long to click
+  "DwellRadiusPx": 150,           // the timer restarts if your gaze moves farther than this (pixels)
+  "DwellRearmMs": 0,              // 0 = after a click, look away before the next click
+                                  // >0 = if you keep looking at the same spot, click again after this many ms
+  "MouseSmoothWindow": 5,         // cursor smoothing, average of the last N frames (higher = steadier, slower)
+
+  // ===== 4. RED DOT / TRACKING =====
+  "GazeDotSize": 30.0,            // red dot diameter in pixels
+  "SmoothingAlpha": 0.2,          // 0..1, lower = smoother but laggier dot
+  "GazeTimeoutMs": 1000,          // no face for this long = gaze lost (dwell paused, nothing logged)
+  "LiveLoopMs": 30,               // update interval, 30 = about 30 updates per second
+  "ShowGazeVector": false         // true = also open the extra "Gaze Vectors" window
+}
